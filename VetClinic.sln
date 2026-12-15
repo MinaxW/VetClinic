@@ -1,11 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37806.7 d17.14
+VisualStudioVersion = 17.14.37806.7
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VetClinic.WinForms", "VetClinic.WinForms.csproj", "{361AB678-C4A4-4F21-A357-A5EF664C90D5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VetClinic.Entities", "..\VetClinic.Entities\VetClinic.Entities.csproj", "{BD615285-BFDE-4AFC-9988-3BA692D3BF93}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VetClinic.Entities", "VetClinic.Entities\VetClinic.Entities.csproj", "{A6BE236C-45AA-47E4-27AF-8E9E76690934}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -17,10 +17,10 @@ Global
 		{361AB678-C4A4-4F21-A357-A5EF664C90D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{361AB678-C4A4-4F21-A357-A5EF664C90D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{361AB678-C4A4-4F21-A357-A5EF664C90D5}.Release|Any CPU.Build.0 = Release|Any CPU
-		{BD615285-BFDE-4AFC-9988-3BA692D3BF93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{BD615285-BFDE-4AFC-9988-3BA692D3BF93}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{BD615285-BFDE-4AFC-9988-3BA692D3BF93}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{BD615285-BFDE-4AFC-9988-3BA692D3BF93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6BE236C-45AA-47E4-27AF-8E9E76690934}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6BE236C-45AA-47E4-27AF-8E9E76690934}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6BE236C-45AA-47E4-27AF-8E9E76690934}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6BE236C-45AA-47E4-27AF-8E9E76690934}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
