@@ -1,4 +1,6 @@
-﻿namespace VetClinic.Entities.Entities;
+﻿using VetClinic.Entities.Enums;
+
+namespace VetClinic.Entities.Entities;
 
 public class Pet {
     public int Id { get; set; }
@@ -20,4 +22,10 @@ public class Pet {
     public int? BreedId { get; set; }
 
     public Breed? Breed { get; set; }
+
+    public ICollection<Appointment> Appointments { get; set; }
+        = new List<Appointment>();
+
+    public ICollection<Visit> Visits { get; set; }
+        = new List<Visit>();
 }
